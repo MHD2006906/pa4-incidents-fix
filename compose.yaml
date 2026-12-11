@@ -4,7 +4,7 @@ services:
       context: .
       args:
         SEED: "23"
-    image: bytown-linkwatch:seed-30
+    image: bytown-linkwatch:seed-23
     container_name: bytown-linkwatch-23
     environment:
       - DATA_FILE=/app/data/links.log
