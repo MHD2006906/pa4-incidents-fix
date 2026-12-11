@@ -6,4 +6,4 @@ WORKDIR /app
 COPY linkwatch.py server.py ./
 COPY data/ ./data/
 EXPOSE 8823
-CMD ["python", "app.py"]
+CMD ["python", "server.py"]
